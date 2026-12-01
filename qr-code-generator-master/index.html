@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>QR code generator | devChallenges.io</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="container">
+      <div class="generator">
+        <img src="resources/Logo.svg" alt="logo" class="logo">
+      </div>
+      <div class="controls">
+        <input type="text" placeholder="Enter an url" id="input">
+        <button type="button" id="generate-btn">QR Code</button>
+      </div>
+      <div id="qr-result" aria-live="polite" hidden>
+        <div class="qr-visual">
+          <img alt="QR Code" id="qr-code" />
+        </div>
+        <div class="result-actions">
+          <button type="button" id="download-btn">
+            Download
+            <img src="resources/Load_circle_duotone.svg" alt="download icon" />
+          </button>
+          <button type="button" id="share-btn">
+            Share
+            <img src="resources/link_alt.svg" alt="share icon" />
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <div class="author-info">
+      Coded by <a href="#">Neha</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
