@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <meta name="description" content="Generate and download a QR code from any URL." />
     <link
       rel="icon"
       href="resources/favicon.ico"
@@ -17,7 +17,7 @@
   <body>
     <main class="container">
       <div class="generator">
-        <img src="resources/Logo.svg" alt="logo" class="logo">
+        <img src="resources/Logo.svg" alt="logo" class="logo" width="189" height="40" />
       </div>
       <div class="controls">
         <input type="text" placeholder="Enter an url" id="input">
@@ -25,16 +25,16 @@
       </div>
       <div id="qr-result" aria-live="polite" hidden>
         <div class="qr-visual">
-          <img alt="QR Code" id="qr-code" />
+          <img alt="QR Code" id="qr-code" width="150" height="150" />
         </div>
         <div class="result-actions">
           <button type="button" id="download-btn">
             Download
-            <img src="resources/Load_circle_duotone.svg" alt="download icon" />
+            <img src="resources/Load_circle_duotone.svg" alt="download icon" width="24" height="24" />
           </button>
           <button type="button" id="share-btn">
             Share
-            <img src="resources/link_alt.svg" alt="share icon" />
+            <img src="resources/link_alt.svg" alt="share icon" width="24" height="24" />
           </button>
         </div>
       </div>
