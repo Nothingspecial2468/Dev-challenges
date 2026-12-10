@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A multi-step registration form" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Multi-step Register Form | devChallenges.io</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    
+  </head>
+  <body>
+
+    <main class="container">
+
+      <form class="register-form" novalidate>
+
+        <section id="register-section" class="form-step active">
+          <div class="step-card">
+            <h2>Register</h2>
+
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Enter your name" />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="Example@gmail.com" />
+            </div>
+
+            <button type="submit" class="continue-btn">Continue</button>
+          </div>
+
+          <div class="step-indicator">
+            <span>Step 1 of 3</span>
+            <span class="dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </span>
+          </div>
+        </section>
+
+        <section id="topics-section" class="form-step" hidden>
+          <div class="step-card">
+            <h2>Which topics are you interested in?</h2>
+
+            <div class="topics-option" role="group" aria-label="Choose one or more topics">
+              <button type="button" class="topic-btn" aria-pressed="false">
+                Software Development
+              </button>
+              <button type="button" class="topic-btn" aria-pressed="false">
+                User Experience
+              </button>
+              <button type="button" class="topic-btn" aria-pressed="false">
+                Graphic Design
+              </button>
+            </div>
+            <p id="topic-error" class="topic-error" role="alert" hidden>
+              Select at least one topic to continue.
+            </p>
+
+            <button type="submit" class="continue-btn">Continue</button>
+          </div>
+
+          <div class="step-indicator">
+            <span>Step 2 of 3</span>
+            <span class="dots">
+              <span class="dot"></span>
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </span>
+          </div>
+        </section>
+
+        <section id="summary-section" class="form-step" hidden>
+          <div class="step-card">
+            <h2>Summary</h2>
+
+            <dl class="summary-details">
+              <dt>Name:</dt>
+              <dd id="summary-name"></dd>
+
+              <dt>Email:</dt>
+              <dd id="summary-email"></dd>
+            </dl>
+
+            <p>Topics:</p>
+            <ul id="summary-topics">
+            </ul>
+
+            <p id="success-message" class="success-message" role="status" hidden>
+              Registration complete. Thank you!
+            </p>
+            <button type="submit" class="continue-btn">Submit</button>
+          </div>
+
+          <div class="step-indicator">
+            <span>Step 3 of 3</span>
+            <span class="dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot active"></span>
+            </span>
+          </div>
+        </section>
+
+      </form>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
