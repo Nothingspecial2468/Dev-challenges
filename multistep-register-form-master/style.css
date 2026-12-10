@@ -57,7 +57,7 @@ h2{
 }
 
 .form-field input::placeholder{
-    color:#6C727F;
+    color:#A1A1A9;
 }
 
 .form-field input:focus-visible {
@@ -87,7 +87,7 @@ h2{
     border-radius:12px;
     border:1px solid #4D5562;
     background:#394150;
-    color:#A1A1A9;
+    color:#B5B7BE;
     cursor:pointer;
     text-align:left;
     font:inherit;
@@ -162,7 +162,7 @@ h2{
     justify-content: center;
     gap: 16px;
     margin-top: 24px;
-    color: #6C727F;
+    color: #A1A1A9;
     font-size: 12px;
 }
 
