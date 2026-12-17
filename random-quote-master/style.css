@@ -75,6 +75,11 @@ h1{
     display: flex;
 }
 
+.option-btns img{
+    width: 16px;
+    height: 16px;
+}
+
 .option-btns button{
     font-size: 12px;
     border-radius: 12px;
