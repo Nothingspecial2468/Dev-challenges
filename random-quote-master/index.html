@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Random Quote Challenge" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <title>Random Quote | devChallenges.io</title>
+  </head>
+  <body>
+
+    <main class="container">
+
+      <div class="quote-card">
+
+        <h1>George Bernard Shaw</h1>
+
+        <div class="selection-btns" role="group" aria-label="Quote Categories">
+
+          <button class="famous-btn" type="button">Famous Quotes</button>
+
+          <button class="inspirational-btn" type="button">Inspirational</button>
+
+        </div>
+
+        <blockquote class="quote-container">
+
+          <p id="quote">"Hello there it's a random text i am typing here just to style the quote text."</p>
+
+        </blockquote>
+
+      </div>
+
+      <div class="option-btns" role="group" aria-label="Quote actions">
+
+        <button class="random-btn" id="random-btn" type="button">
+          Random
+          <img src="resources/regroup.svg" alt="" />
+        </button>
+
+        <button class="share-btn" id="share-btn" type="button" aria-label="Share quote">
+          Share
+          <img src="resources/link.svg" alt="" />
+        </button>
+        
+      </div>
+
+    </main>
+
+   <script src="script.js"></script>
+  </body>
+</html>

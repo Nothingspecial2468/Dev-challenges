@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-color: #111629;
+    color: #E3E8EF;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: calc(100% - 2rem);
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.quote-card{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 1.6rem;
+    background-color: #20293A;
+    background-image: url("resources/bg-image-random-quote.svg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+h1{
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.selection-btns{
+    margin-bottom: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+.selection-btns button{
+    font-size: 10px;
+    background: transparent;
+    color: #a3a3ff;
+    border: 1px solid #a3a3ff;
+    border-radius: 999px;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+.quote-container{
+    width: 100%;
+    max-width: 420px;
+    margin: 18px 0 16px;
+}
+
+.quote-container p{
+    text-align: center;
+    font-size: 24px;
+    line-height: 1.25;
+}
+
+.option-btns{
+    gap: 12px;
+    display: flex;
+}
+
+.option-btns button{
+    font-size: 12px;
+    border-radius: 12px;
+    background-color: #20293A;
+    color: #E3E8EF;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    padding: 10px 12px;
+    cursor: pointer;
+}
