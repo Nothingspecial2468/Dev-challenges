@@ -22,25 +22,30 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 400px;
-    padding: 40px 25px;
+    justify-content: center;
+    position: relative;
+    top: 6px;
+    width: 364px;
+    height: 384px;
+    padding: 0 20px;
 }
 
 .game-card img{
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
 #word-display{
     background-color: #4A5567;
     color: #F2F5F9;
-    padding: 15px 10px;
+    padding: 10px;
     width: 322px;
+    height: 62px;
     border-radius: 5px;
     font-size: 32px;
     line-height: 1.2;
     letter-spacing: 14px;
     text-align: center;
-    margin-bottom: 18px;
+    margin-bottom: 28px;
 }
 
 .game-status{
@@ -48,7 +53,7 @@ body{
     justify-content: space-between;
     align-items: center;
     width: 322px;
-    margin-bottom: 25px;
+    margin-bottom: 52px;
     color: #97A3B6;
     font-size: 12px;
 }
@@ -96,7 +101,7 @@ body{
     display: flex;
     justify-content: center;
     gap: 8px;
-    margin-bottom: 25px;
+    margin-bottom: 53px;
 }
 
 .letter-input{
