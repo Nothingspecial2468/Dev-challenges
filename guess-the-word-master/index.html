@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Guess the word" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Guess The Word Game | devChallenges.io</title>
+  </head>
+  <body>
+    <main class="game-card">
+      <img src="resources/word-scramblle-logo.svg" alt="Word Scramblle">
+      <p id="word-display">relowf</p>
+
+      <div class="game-status">
+        <div class="tries-container">
+          <p>Tries(4/5):</p>
+          <div class="dot-container">
+            <span class="tries"></span>
+            <span class="tries"></span>
+            <span class="tries"></span>
+            <span class="tries"></span>
+            <span class="tries"></span>
+          </div>
+        </div>
+
+        <div class="mistakes-container">
+          <p>Mistakes:</p>
+          <div class="mistakes">
+            <span class="letter">a</span>
+            <span class="letter">e</span>
+            <span class="letter">w</span>
+            <span class="letter">r</span>
+          </div>
+        </div>
+      </div>
+
+      <form>
+        <div class="input-container">
+          <input type="text" class="letter-input" maxlength="1" aria-label="Enter a letter" value="f"/>
+          <input type="text" class="letter-input" maxlength="1" aria-label="Enter a letter" value="l"/>
+          <input type="text" class="letter-input" maxlength="1" aria-label="Enter a letter" value="o"/>
+          <input type="text" class="letter-input" maxlength="1" aria-label="Enter a letter" value="w"/>
+          <input type="text" class="letter-input" maxlength="1" aria-label="Enter a letter" value="-"/>
+          <input type="text" class="letter-input" maxlength="1" aria-label="Enter a letter" value=""/>
+        </div>
+
+        <div class="action-btns">
+          <button type="button" class="random-btn">Random</button>
+          <button type="button" class="reset-btn">Reset</button>
+        </div>
+      </form>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

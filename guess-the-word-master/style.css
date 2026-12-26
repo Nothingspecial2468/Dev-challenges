@@ -1,0 +1,147 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(resources/bg-guess-the-word.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-card{
+    background-color: #030616;
+    color: #F2F5F9;
+    border-radius: 11px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    padding: 40px 25px;
+}
+
+.game-card img{
+    margin-bottom: 25px;
+}
+
+#word-display{
+    background-color: #4A5567;
+    color: #F2F5F9;
+    padding: 15px 10px;
+    width: 322px;
+    border-radius: 5px;
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: 14px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.game-status{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 322px;
+    margin-bottom: 25px;
+    color: #97A3B6;
+    font-size: 12px;
+}
+
+.tries-container,
+.mistakes-container{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.dot-container,
+.mistakes{
+    display: flex;
+    align-items: center;
+}
+
+.dot-container{
+    gap: 5px;
+}
+
+.tries{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #4A5567;
+}
+
+.tries:nth-child(-n+4){
+    background: linear-gradient(135deg, #7429C6, #c7368e);
+}
+
+.mistakes{
+    gap: 4px;
+    color: #F2F5F9;
+}
+
+.letter{
+    font-size: 12px;
+    color: #F2F5F9;
+}
+
+.input-container{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.letter-input{
+    width: 42px;
+    height: 42px;
+    border: 1px solid #4A5567;
+    border-radius: 6px;
+    background: transparent;
+    color: #F2F5F9;
+    text-align: center;
+    font-size: 18px;
+}
+
+.correct-letter{
+    border: 2px solid #48BB78;
+    color: #48BB78;
+}
+
+.letter-input:focus{
+    outline: none;
+    caret-color: #c7368e;
+    border: 2px solid #c7368e;
+}
+
+.action-btns{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.random-btn,
+.reset-btn{
+    width: 150px;
+    height: 42px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #7429C6, #c7368e);
+}
+
+.random-btn:hover,
+.reset-btn:hover{
+    background: linear-gradient(135deg, #7429C6, #DC4EAF);
+    transition: 0.2s ease;
+    filter: brightness(1.08);
+}
